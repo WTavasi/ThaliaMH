@@ -1,4 +1,5 @@
 import React from 'react';
+import '../App.css';
 
  const Aboutus = () => {
     return (
@@ -6,7 +7,7 @@ import React from 'react';
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>About Us</title>
-        <link rel="stylesheet" href="App.css" />
+
            {/* Navigation bar */}
     <nav className="navbar">
         <h1 className="logo">THALIA©</h1>
