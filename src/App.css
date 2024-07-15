@@ -36,3 +36,320 @@
     transform: rotate(360deg);
   }
 }
+
+/* Start of old thalia.css code */
+
+* {
+  box-sizing: border-box;
+}
+
+@media(min-width:990px) {
+
+  body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+/*Navigation bar styling*/
+  .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 8vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: -8px;
+      margin-left: -8px;
+      padding-right: 100px;
+      background-color: rgb(46, 62, 97);
+  }
+
+  .logo {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      padding: 3px 12px;
+      color: rgb(236, 233, 217);
+  }
+
+  .icons {
+      display: flex;
+      gap: 30px;
+      padding-right: 30px;
+  }
+/*End of header styling*/
+/* 1st to 4th Heading styling*/
+  h1, h2, h3, h4 {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      text-align: center;
+  }
+/* Text Box Styling*/
+  .box1, .box2, .box3, .box4 {
+      width: 250px;
+      text-align: center;
+      border-radius: 15px;
+      color:antiquewhite;
+      margin: 24px;
+      padding: 16px 0px;
+      border: 1px solid rgb(106, 129, 137);
+  }
+
+  .box1 {
+      background-color: rgb(32, 193, 191);
+  }
+
+  .box2 {
+      background-color: burlywood;
+  }
+
+  .box3 {
+      background-color: royalblue;
+  }
+
+  .box4 {
+      background-color: rgba(193, 129, 32, 0.884);
+  }
+
+  .box1:hover, .box2:hover, .box3:hover, .box4:hover {
+      background-color: rgb(106, 129, 137);
+  }
+
+  .therapyselect {
+          text-align: center;
+          font-size: large;
+          width: 100%;
+          border-radius: 15px;
+          padding: 10px 15px;
+          background-color: rgb(236, 233, 217);
+          font-weight: lighter;
+          bottom: 200px;
+          left: 20px;
+          display: flex;
+          justify-content: space-around;
+  }
+
+  .section1 {
+      display: flex;
+      margin: 20px auto;
+      justify-content: space-around;
+      align-items: center;
+      margin-bottom: 100px;
+  }
+
+  .video {
+      width: 600px;
+      height: 300px;
+      border-radius: 14px;
+  }
+
+  .subsec1 {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      margin: 24px auto;
+      width: 960px;
+      overflow: hidden;
+  }
+
+  .b1 {
+      width: 240px;
+      border: 1px solid rgb(106, 129, 137);
+      border-radius: 10px;
+  }
+
+  .img2 {
+      width: 100%;
+      border-top-right-radius: 10px;
+      border-top-left-radius: 10px;
+  }
+
+  .box-txt {
+      padding: 0px 6px;
+  }
+
+  h6 {
+      padding: 3px;
+      margin-bottom: -13px;
+      margin-top: 0px;
+  }
+
+  .section2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      margin-top: 120px;
+  }
+
+  .therapy-txt {
+      margin-top: 50px;
+  }
+
+  .home, .about, .ourimpact, .help {
+      text-decoration: none;
+      color: rgb(236, 233, 217);
+  }
+
+  .help:hover, .ourimpact:hover, .about:hover, .home:hover {
+      color: rgba(193, 129, 32, 0.884);
+      padding: 2px 5px;
+      border-radius: 5px;
+  }
+
+  .container {
+      padding: 60px 70px;
+  }
+
+  .open {
+      position: static;
+      margin-bottom: 50px;
+  }
+
+  .open-txt {
+      text-align: center;
+      font-size: large;
+      width: 100%;
+      color: rgb(236, 233, 217);
+      border-radius: 15px;
+      padding: 10px 15px;
+      background-color: black;
+      font-weight: lighter;
+      bottom: 200px;
+      left: 20px;
+  }
+/* Team info*/
+  .mission {
+      width: 500px;
+      border: 1px solid rgb(106, 129, 137);
+      border-radius: 7px;
+  }
+  .value {
+      width: 500px;
+      border: 1px solid rgb(106, 129, 137);
+      border-radius: 7px;
+  }
+
+  .missionvalue-txt {
+      font-size: medium;
+      padding: 1px 8px;
+  }
+
+  .brain-img {
+      width: 100%;
+      border-bottom-left-radius: 7px;
+      border-bottom-right-radius: 7px;
+  }
+  .people-img{
+      width: 35%;
+      border-bottom-left-radius: 7px;
+      border-bottom-right-radius: 7px;  
+  }
+
+  .teaminfo {
+      margin: 20px;
+      display: flex;
+      justify-content: space-between;
+  }
+
+  .our-team {
+      width: 500px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      border: 1px solid rgb(106, 129, 137);
+      padding-top: 10px;
+      padding-left: 12px;
+      border-radius: 7px;
+      background-color: rgb(245, 245, 220);
+  }
+
+  .story-img {
+      border-radius: 50%;
+  }
+
+  .team-head {
+      width: 100%;
+  }
+/* Footer styling Details*/
+  .footer {
+      width: 100%;
+      background-color: black;
+      padding: 20px 24px;
+  }
+
+  .bi {
+      color: rgb(236, 233, 217);
+  }
+
+  .mail-txt {
+      color: rgb(236, 233, 217);
+  }
+
+  .phno {
+      color: rgb(236, 233, 217);
+  }
+
+  .foot-icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+  }
+
+  .foot-txt {
+      color: rgb(236, 233, 217);
+      text-align: center;
+  }
+
+  .role {
+      font-size: 10px;
+      text-align: center;
+  }
+
+  .name {
+      text-align: center;
+  }
+/*End of Footer Styling Details*/
+/* Additional styles for the Our Impact page */
+  .intro, .statistics, .testimonials, .stories {
+      margin-bottom: 40px;
+  }
+
+  .stats-grid {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+  }
+
+  .testimonial-item {
+      margin: 20px 0;
+      text-align: center;
+  }
+
+  .more-content {
+      display: none;
+  }
+
+  .stories {
+      max-width: 800px;
+      margin: 0 auto;
+  }
+
+  .story-item {
+      border: 1px solid rgb(106, 129, 137);
+      border-radius: 10px;
+      padding: 15px;
+      margin: 20px 0;
+      background-color: rgb(245, 245, 220);
+  }
+
+  .read-more {
+      color: rgb(46, 62, 97);
+      text-decoration: none;
+  }
+
+  .read-more:hover {
+      text-decoration: underline;
+  }
+
+  .testimonial-author {
+      font-style: italic;
+  }
+}
