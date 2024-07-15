@@ -6,12 +6,12 @@ const Ourimpact = () => {
       <meta charSet="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Our Impact</title>
-      <link rel="stylesheet" href="thalia.css" />
+      <link rel="stylesheet" href="App.css" />
        {/* Navigation bar */}
       <nav className="navbar">
       <h1 className="logo">THALIA©</h1>
     <div className="icons">
-      <a href="/" className="home">Home</a>
+      <a href="/home" className="home">Home</a>
       <a href="/aboutus" className="about">About Us</a>
       <a href="/ourimpact" className="ourimpact">Our Impact</a>
     </div>
