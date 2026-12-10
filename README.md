@@ -1,70 +1,69 @@
-# Getting Started with Create React App
+# Thalia
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Thalia Mental Healthcare is a mental health support and awareness website. It introduces the organisation and its founding team, shows its community impact, and points visitors to resources: an assessment form, a self-care guide, anonymous therapist chat and a personal journal.
 
-## Available Scripts
+Built with **React 19**, **React Router 7** and **Vite**.
 
-In the project directory, you can run:
+## Getting started
 
-### `npm start`
+Requirements: **Node.js 20.19+** (22 LTS recommended; see `.nvmrc`).
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm run dev
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The dev server starts at http://localhost:5173.
 
-### `npm test`
+## Scripts
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Command           | What it does                                  |
+| ----------------- | --------------------------------------------- |
+| `npm run dev`     | Start the dev server with hot reload          |
+| `npm run build`   | Build for production into `dist/`             |
+| `npm run preview` | Serve the production build locally            |
+| `npm run lint`    | Lint the source with ESLint                   |
 
-### `npm run build`
+## Project structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+thalia-react/
+├── docs/                    # Design reference (colour palette)
+├── public/                  # Static files served as-is
+│   └── documents/           # Downloadable PDFs (assessment, self-care guide)
+├── src/
+│   ├── assets/images/       # Images imported by components (team photos, etc.)
+│   ├── components/          # Shared UI: Layout, Navbar, Footer, VideoEmbed, StoryCard
+│   ├── data/                # Page content (team, stats, testimonials, resources, contact)
+│   ├── pages/               # Route pages: Home, About, Impact, NotFound
+│   ├── styles/global.css    # Global styles and design tokens
+│   ├── App.jsx              # Routes
+│   └── main.jsx             # Entry point
+├── index.html
+├── vite.config.js
+└── eslint.config.js
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Most text lives in `src/data/`, so content can be updated without touching page layouts.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Routes
 
-### `npm run eject`
+| Path      | Page       |
+| --------- | ---------- |
+| `/`       | Home       |
+| `/about`  | About Us   |
+| `/impact` | Our Impact |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The old paths (`/home`, `/aboutus`, `/ourimpact`) redirect to the new ones.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Deployment
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+`npm run build` outputs a static site to `dist/`. Because the app uses client-side routing, configure your host to serve `index.html` for unknown paths (for example, a `_redirects` file on Netlify or a rewrite rule on Vercel).
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Colour palette
 
-## Learn More
+| Teal      | Sky       | Deep teal | Slate     | Cream     | Navy      |
+| --------- | --------- | --------- | --------- | --------- | --------- |
+| `#20c1bf` | `#a7cae3` | `#057672` | `#6a8189` | `#ece9d9` | `#2e3e61` |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+These are defined as CSS variables at the top of `src/styles/global.css`.
